@@ -9,6 +9,6 @@ To what extent did Storm Daniel (5-9 September 2023) inundate Eastern Thessaly, 
 
 <img width="968" height="526" alt="Screenshot 2026-12-13 at 10 53 39" src="https://github.com/user-attachments/assets/ea1bf9a7-c019-4ad1-9d57-b9b05f086ad4" />
 
-#Results
+Results
 1. **Flood extent:** about 111 km² of the study area was flooded on 13 September, falling to about 34 km² by 18 September.
 2. **Vegetation change:** flooded areas showed a much larger NDVI decrease (about -0.26 on 13 Sept and -0.20 on 18 Sept masks) than non-flooded areas (about -0.02).
