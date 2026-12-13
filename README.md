@@ -1,6 +1,6 @@
 A Google Colab / Python notebook (using Google Earth Engine) that:
 - maps flood extent from Sentinel-1 SAR (descending, IW, VV; Lee speckle filter, slope mask, -19 dB water threshold plus 3 dB backscatter-decrease change detection);
-- builds cloud-masked Sentinel-2 median NDVI composites (Aug 2023 and Jul 2024) and calculates NDVI change;
+- builds cloud-masked Sentinel-2 median NDVI composites (Aug 2023 and September 2024) and calculates NDVI change;
 - compares NDVI change inside and outside the mapped flood areas, alongside CHIRPS rainfall and a threshold-sensitivity test.
 
 To what extent did Storm Daniel (5-9 September 2023) inundate Eastern Thessaly, as mapped by Sentinel-1 change detection on 13 and 18 September 2023, and how did flooded areas differ from non-flooded areas in vegetation change (Sentinel-2 NDVI, August 2023 to July 2024)?
